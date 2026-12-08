@@ -51,7 +51,6 @@
       opacity: 0.55;
     }
 
-    /* Ambient Glow */
     .ambient-glow {
       position: fixed;
       width: 420px;
@@ -72,7 +71,6 @@
       100% { transform: translate(35px, 28px) scale(1.12); }
     }
 
-    /* Preloader */
     #preloader {
       position: fixed;
       inset: 0;
@@ -111,7 +109,6 @@
       to { transform: translateX(0); }
     }
 
-    /* Ticker */
     .ticker {
       position: relative;
       z-index: 10;
@@ -136,7 +133,6 @@
       100% { transform: translateX(-50%); }
     }
 
-    /* Header */
     header {
       position: sticky;
       top: 0;
@@ -145,7 +141,6 @@
       -webkit-backdrop-filter: blur(16px);
       background: rgba(7, 7, 9, 0.85);
       border-bottom: 1px solid var(--line);
-      transition: background 0.25s ease, border-color 0.25s ease;
     }
 
     .nav {
@@ -268,7 +263,6 @@
       padding: 28px 20px 80px;
     }
 
-    /* Scroll Reveal + Stagger */
     .reveal {
       opacity: 0;
       transform: translateY(24px);
@@ -277,7 +271,6 @@
 
     .reveal.visible { opacity: 1; transform: translateY(0); }
 
-    /* Hero */
     .hero {
       border: 1px solid var(--line);
       background: linear-gradient(160deg, rgba(21,21,27,0.92) 0%, rgba(10,10,13,0.96) 100%);
@@ -320,7 +313,6 @@
       text-transform: uppercase;
       margin-bottom: 18px;
       background: rgba(255,255,255,0.04);
-      animation: fadeSlideUp 0.6s ease both;
     }
 
     h1 {
@@ -340,11 +332,6 @@
     @keyframes chromeShift {
       0% { background-position: 0% center; }
       100% { background-position: 200% center; }
-    }
-
-    @keyframes fadeSlideUp {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
     }
 
     .hero-copy { color: var(--muted); max-width: 520px; font-size: 15px; margin-bottom: 24px; }
@@ -381,6 +368,12 @@
       gap: 18px;
     }
 
+    .countdown-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
     .countdown-label { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
     .countdown-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
     .time-box {
@@ -392,7 +385,7 @@
     }
     .time-box:hover { border-color: var(--line-strong); transform: translateY(-2px); }
     .time-num { font-size: 20px; font-weight: 700; display: block; }
-    .time-unit { font-size: 9px; color: var(--muted); letter-spacing: 0.12em; }
+    .time-unit { font-size: 9px; color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; }
 
     .meta-list {
       border-top: 1px solid var(--line);
@@ -407,7 +400,6 @@
     .meta-row { display: flex; justify-content: space-between; gap: 10px; }
     .meta-row strong { color: var(--text); text-align: right; }
 
-    /* CLEAN LUXURY PRODUCT GALLERY */
     .product-grid {
       display: grid;
       grid-template-columns: 1.12fr 0.88fr;
@@ -593,7 +585,6 @@
       padding: 6px 12px;
     }
 
-    /* FULL INTERACTIVE LIGHTBOX (SWIPE + ARROWS + ZOOM) */
     #lightbox {
       position: fixed;
       inset: 0;
@@ -626,10 +617,7 @@
       z-index: 155;
     }
 
-    .lb-controls {
-      display: flex;
-      gap: 8px;
-    }
+    .lb-controls { display: flex; gap: 8px; }
 
     .lb-btn {
       background: rgba(21, 21, 27, 0.9);
@@ -699,7 +687,6 @@
       letter-spacing: 0.14em;
     }
 
-    /* Product Details */
     .details-card {
       border: 1px solid var(--line);
       background: var(--surface);
@@ -724,8 +711,8 @@
       border-bottom: 1px solid var(--line);
     }
 
-    .price { font-size: 26px; font-weight: 700; transition: transform 0.2s ease; }
-    .tax-note { font-size: 10px; color: var(--muted); letter-spacing: 0.1em; }
+    .price { font-size: 26px; font-weight: 700; }
+    .tax-note { font-size: 10px; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; }
     .desc { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
 
     .option-group { margin-bottom: 20px; }
@@ -798,7 +785,6 @@
 
     .shopify-status { margin-top: 12px; font-size: 11px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
 
-    /* Specs & FAQ */
     .specs-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -810,7 +796,7 @@
     .spec-box {
       padding: 24px;
       border-right: 1px solid var(--line);
-      transition: background 0.25s ease, transform 0.25s ease;
+      transition: background 0.25s ease;
     }
     .spec-box:hover { background: var(--surface-2); }
     .spec-box:last-child { border-right: none; }
@@ -831,7 +817,6 @@
     .admin-trigger { background: var(--surface-2); color: var(--text); border: 1px solid var(--line-strong); padding: 8px 14px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; transition: all 0.2s; }
     .admin-trigger:hover { background: var(--text); color: var(--bg); }
 
-    /* Cart Drawer */
     .backdrop { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.78); backdrop-filter: blur(4px); display: none; z-index: 70; }
     .backdrop.open { display: block; }
     .drawer { position: fixed; top: 0; right: -100%; width: 100%; max-width: 420px; height: 100dvh; background: var(--surface); border-left: 1px solid var(--line-strong); z-index: 80; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; transition: right 0.3s cubic-bezier(0.22, 1, 0.36, 1); }
@@ -840,20 +825,19 @@
     .close-btn { background: var(--surface-2); color: var(--text); border: 1px solid var(--line); padding: 7px 12px; font-size: 11px; cursor: pointer; transition: all 0.2s; }
     .close-btn:hover { border-color: var(--line-strong); }
     .cart-items { flex: 1; overflow-y: auto; padding: 16px 0; display: flex; flex-direction: column; gap: 10px; }
-    .cart-item { border: 1px solid var(--line); background: var(--surface-2); padding: 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; animation: fadeSlideUp 0.25s ease; }
+    .cart-item { border: 1px solid var(--line); background: var(--surface-2); padding: 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
     .drawer-foot { border-top: 1px solid var(--line); padding-top: 16px; }
     .total-row { display: flex; justify-content: space-between; font-size: 16px; font-weight: 700; margin-bottom: 14px; }
 
-    /* Size Modal */
     .modal { position: fixed; inset: 0; z-index: 90; display: none; align-items: center; justify-content: center; padding: 16px; background: rgba(0,0,0,0.82); backdrop-filter: blur(6px); }
-    .modal.open { display: flex; animation: lbFade 0.2s ease; }
+    .modal.open { display: flex; }
     .modal-box { width: 100%; max-width: 480px; background: var(--surface); border: 1px solid var(--line-strong); padding: 22px; }
     .size-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 12px; }
     .size-table th, .size-table td { border: 1px solid var(--line); padding: 10px; text-align: center; }
 
     /* MOBILE-FIRST ADMIN PANEL */
     #adminOverlay { position: fixed; inset: 0; z-index: 120; background: #060608; display: none; flex-direction: column; height: 100dvh; overflow: hidden; }
-    #adminOverlay.open { display: flex; animation: lbFade 0.22s ease; }
+    #adminOverlay.open { display: flex; }
     .admin-topbar { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; background: var(--surface); border-bottom: 1px solid var(--line); flex-shrink: 0; }
     .admin-sync-badge { font-size: 10px; padding: 4px 8px; border: 1px solid var(--line-strong); color: var(--success); }
     .admin-tabs { display: flex; overflow-x: auto; gap: 6px; padding: 10px 16px; background: var(--surface-2); border-bottom: 1px solid var(--line); flex-shrink: 0; scrollbar-width: none; }
@@ -867,6 +851,7 @@
     .field-card label { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-family: 'Space Mono', monospace; }
     .field-card input[type="text"], .field-card input[type="number"], .field-card input[type="datetime-local"], .field-card select, .field-card textarea { width: 100%; background: var(--surface-2); border: 1px solid var(--line-strong); color: var(--text); padding: 13px 12px; font-size: 16px; font-family: 'Space Grotesk', sans-serif; border-radius: 0; }
     .field-card textarea { min-height: 84px; resize: vertical; }
+    .two-col-inputs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
     .upload-box { border: 1px dashed var(--line-strong); background: var(--surface-2); padding: 14px; display: flex; flex-direction: column; gap: 12px; }
     .upload-preview { max-height: 100px; max-width: 100%; object-fit: contain; background: #000; border: 1px solid var(--line); padding: 6px; display: none; }
 
@@ -902,6 +887,7 @@
       .nav-links, .status-pill { display: none; }
       .hero { padding: 24px 18px; }
       .gallery-arrow { width: 36px; height: 36px; font-size: 18px; }
+      .two-col-inputs { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -932,9 +918,9 @@
       </div>
 
       <nav class="nav-links mono">
-        <a href="#drop">Drop 01</a>
-        <a href="#specs">Dettagli</a>
-        <a href="#faq">FAQ</a>
+        <a href="#drop" id="navDropLink">Drop 01</a>
+        <a href="#specs" id="navSpecsLink">Dettagli</a>
+        <a href="#faq" id="navFaqLink">FAQ</a>
       </nav>
 
       <div class="nav-actions">
@@ -942,7 +928,7 @@
           <span class="status-dot" id="liveDot"></span>
           <span id="liveStatusText">DROP LIVE</span>
         </div>
-        <button type="button" class="cart-btn mono" id="openCartBtn">Carrello (<span id="cartCount">0</span>)</button>
+        <button type="button" class="cart-btn mono" id="openCartBtn"><span id="cartBtnPrefix">Carrello</span> (<span id="cartCount">0</span>)</button>
       </div>
     </div>
   </header>
@@ -956,30 +942,31 @@
           Felpa regular fit heavyweight costruita su base ~400 GSM. Linee pulite, estetica essenziale dark-Y2K e checkout diretto su Shopify.
         </p>
         <div class="hero-cta-row">
-          <a href="#drop" class="btn-primary mono">Esplora Drop 01</a>
+          <a href="#drop" class="btn-primary mono" id="heroPrimaryCta">Esplora Drop 01</a>
           <button type="button" class="btn-ghost mono" id="openSizeModalHero">Guida Taglie</button>
         </div>
       </div>
 
       <div class="hero-side">
-        <div class="countdown-label mono" id="countdownTitle">CHIUSURA DROP / PROSSIMO RESTOCK</div>
-        <div class="countdown-grid mono">
-          <div class="time-box"><span class="time-num" id="cdDays">00</span><span class="time-unit">GG</span></div>
-          <div class="time-box"><span class="time-num" id="cdHours">00</span><span class="time-unit">ORE</span></div>
-          <div class="time-box"><span class="time-num" id="cdMins">00</span><span class="time-unit">MIN</span></div>
-          <div class="time-box"><span class="time-num" id="cdSecs">00</span><span class="time-unit">SEC</span></div>
+        <div class="countdown-wrap" id="countdownWrap">
+          <div class="countdown-label mono" id="countdownTitle">CHIUSURA DROP / PROSSIMO RESTOCK</div>
+          <div class="countdown-grid mono">
+            <div class="time-box"><span class="time-num" id="cdDays">00</span><span class="time-unit" id="cdUnitDays">GG</span></div>
+            <div class="time-box"><span class="time-num" id="cdHours">00</span><span class="time-unit" id="cdUnitHours">ORE</span></div>
+            <div class="time-box"><span class="time-num" id="cdMins">00</span><span class="time-unit" id="cdUnitMins">MIN</span></div>
+            <div class="time-box"><span class="time-num" id="cdSecs">00</span><span class="time-unit" id="cdUnitSecs">SEC</span></div>
+          </div>
         </div>
         <div class="meta-list mono">
-          <div class="meta-row"><span>BRAND</span><strong id="metaBrand">SND — Starship Never Die</strong></div>
-          <div class="meta-row"><span>FIT / WEIGHT</span><strong id="metaFit">Regular Fit (~400 GSM)</strong></div>
-          <div class="meta-row"><span>PREZZO</span><strong id="metaPrice">€50.00</strong></div>
-          <div class="meta-row"><span>CHECKOUT</span><strong>Shopify Storefront API</strong></div>
+          <div class="meta-row"><span id="metaLblBrand">BRAND</span><strong id="metaBrand">SND — Starship Never Die</strong></div>
+          <div class="meta-row"><span id="metaLblFit">FIT / WEIGHT</span><strong id="metaFit">Regular Fit (~400 GSM)</strong></div>
+          <div class="meta-row"><span id="metaLblPrice">PREZZO</span><strong id="metaPrice">€50.00</strong></div>
+          <div class="meta-row"><span id="metaLblCheckout">CHECKOUT</span><strong id="metaValCheckout">Shopify Storefront API</strong></div>
         </div>
       </div>
     </section>
 
     <section class="product-grid reveal" id="drop">
-      <!-- CLEAN MULTI-PHOTO GALLERY -->
       <div class="gallery-wrap">
         <div class="gallery-stage" id="galleryStage">
           <button type="button" class="zoom-chip mono" id="zoomChipBtn">⛶ ZOOM</button>
@@ -996,7 +983,7 @@
               <path d="M84 176H176L182 226H78L84 176Z" fill="rgba(0,0,0,0.12)" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
               <text x="130" y="122" text-anchor="middle" fill="rgba(255,255,255,0.75)" font-family="Space Mono, monospace" font-size="13" font-weight="700" letter-spacing="4">SND</text>
             </svg>
-            <div class="placeholder-hint mono">CARICA LE FOTO IN ADMIN PANEL</div>
+            <div class="placeholder-hint mono" id="placeholderHintText">CARICA LE FOTO IN ADMIN PANEL</div>
           </div>
 
           <div class="gallery-dots" id="galleryDots"></div>
@@ -1005,14 +992,13 @@
         <div class="thumb-strip" id="thumbStrip"></div>
       </div>
 
-      <!-- DETAILS -->
       <div class="details-card">
         <div class="product-kicker mono" id="productKicker">HEAVYWEIGHT HOODIE — REGULAR FIT (~400 GSM)</div>
         <h2 class="product-title" id="productTitle">SND REGULAR HOODIE</h2>
 
         <div class="price-row">
           <div class="price mono" id="productPrice">€50.00</div>
-          <div class="tax-note mono">IVA INCLUSA // SPEDIZIONE TRACCIATA</div>
+          <div class="tax-note mono" id="taxNoteText">IVA INCLUSA // SPEDIZIONE TRACCIATA</div>
         </div>
 
         <p class="desc" id="productDesc">
@@ -1021,23 +1007,23 @@
 
         <div class="option-group">
           <div class="option-head mono">
-            <span>COLORE: <strong id="selectedColorLabel">Heather Grey</strong></span>
+            <span><span id="colorLblPrefix">COLORE</span>: <strong id="selectedColorLabel">Heather Grey</strong></span>
           </div>
           <div class="color-grid" id="colorGrid">
             <button type="button" class="choice-btn active" data-color="Heather Grey">
               <span class="swatch" style="background:#b4b4be;"></span>
-              Heather Grey
+              <span id="colorBtnGrey">Heather Grey</span>
             </button>
             <button type="button" class="choice-btn" data-color="Charcoal Black">
               <span class="swatch" style="background:#202026;"></span>
-              Charcoal Black
+              <span id="colorBtnBlack">Charcoal Black</span>
             </button>
           </div>
         </div>
 
         <div class="option-group">
           <div class="option-head mono">
-            <span>TAGLIA: <strong id="selectedSizeLabel">M</strong></span>
+            <span><span id="sizeLblPrefix">TAGLIA</span>: <strong id="selectedSizeLabel">M</strong></span>
             <button type="button" class="size-guide-link mono" id="openSizeModalBtn">Tabella Taglie</button>
           </div>
           <div class="size-grid" id="sizeGrid"></div>
@@ -1050,33 +1036,32 @@
 
     <section class="specs-grid reveal" id="specs">
       <div class="spec-box">
-        <h3 class="mono">01 / TESSUTO</h3>
+        <h3 class="mono" id="spec1Title">01 / TESSUTO</h3>
         <p id="spec1Text">Cotone heavyweight ~400 GSM, struttura compatta e morbida all'interno.</p>
       </div>
       <div class="spec-box">
-        <h3 class="mono">02 / VESTIBILITÀ</h3>
+        <h3 class="mono" id="spec2Title">02 / VESTIBILITÀ</h3>
         <p id="spec2Text">Regular fit fedele alla taglia; prendi la tua taglia abituale.</p>
       </div>
       <div class="spec-box">
-        <h3 class="mono">03 / CHECKOUT</h3>
+        <h3 class="mono" id="spec3Title">03 / CHECKOUT</h3>
         <p id="spec3Text">Pagamento sicuro gestito direttamente da Shopify (starshipneverdie.myshopify.com).</p>
       </div>
     </section>
 
     <section class="faq-section reveal" id="faq">
-      <h2>FAQ // Informazioni</h2>
+      <h2 id="faqSectionTitle">FAQ // Informazioni</h2>
       <div id="faqList"></div>
     </section>
   </main>
 
   <footer>
     <div class="footer-inner mono">
-      <span>© 2026 SND — STARSHIP NEVER DIE. ALL RIGHTS RESERVED.</span>
+      <span id="footerCopyrightText">© 2026 SND — STARSHIP NEVER DIE. ALL RIGHTS RESERVED.</span>
       <button type="button" class="admin-trigger mono" id="openAdminBtn">[ ADMIN PANEL ]</button>
     </div>
   </footer>
 
-  <!-- FULL INTERACTIVE LIGHTBOX -->
   <div id="lightbox">
     <div class="lb-top">
       <span class="mono" style="font-size:11px;letter-spacing:0.14em;" id="lbCounter">01 / 01</span>
@@ -1092,15 +1077,14 @@
       <button type="button" class="lb-nav next" id="lbNextBtn" aria-label="Foto successiva">›</button>
     </div>
 
-    <div class="lb-bottom-hint mono">SWIPE ORIZZONTALE PER CAMBIARE FOTO • DOPPIO TAP PER ZOOM</div>
+    <div class="lb-bottom-hint mono" id="lbBottomHint">SWIPE ORIZZONTALE PER CAMBIARE FOTO • DOPPIO TAP PER ZOOM</div>
   </div>
 
-  <!-- Cart Drawer -->
   <div class="backdrop" id="cartBackdrop"></div>
   <aside class="drawer" id="cartDrawer">
     <div>
       <div class="drawer-head">
-        <span class="mono" style="font-size:12px;letter-spacing:0.14em;">CARRELLO SND</span>
+        <span class="mono" style="font-size:12px;letter-spacing:0.14em;" id="cartDrawerTitle">CARRELLO SND</span>
         <button type="button" class="close-btn mono" id="closeCartBtn">CHIUDI</button>
       </div>
       <div class="cart-items" id="cartItems"></div>
@@ -1108,7 +1092,7 @@
 
     <div class="drawer-foot">
       <div class="total-row mono">
-        <span>TOTALE</span>
+        <span id="cartTotalLabel">TOTALE</span>
         <span id="cartTotal">€0.00</span>
       </div>
       <button type="button" class="add-btn mono" id="checkoutBtn">Procedi al Checkout Shopify</button>
@@ -1116,21 +1100,25 @@
     </div>
   </aside>
 
-  <!-- Size Guide Modal -->
   <div class="modal" id="sizeModal">
     <div class="modal-box">
       <div style="display:flex;justify-content:space-between;align-items:center;">
-        <span class="mono" style="font-size:12px;letter-spacing:0.14em;">GUIDA TAGLIE (CM) — REGULAR FIT</span>
+        <span class="mono" style="font-size:12px;letter-spacing:0.14em;" id="sizeModalTitle">GUIDA TAGLIE (CM) — REGULAR FIT</span>
         <button type="button" class="close-btn mono" id="closeSizeModal">CHIUDI</button>
       </div>
       <table class="size-table mono">
-        <thead><tr><th>TAGLIA</th><th>TORACE</th><th>LUNGHEZZA</th></tr></thead>
+        <thead>
+          <tr>
+            <th id="thSize">TAGLIA</th>
+            <th id="thChest">TORACE</th>
+            <th id="thLength">LUNGHEZZA</th>
+          </tr>
+        </thead>
         <tbody id="sizeTableBody"></tbody>
       </table>
     </div>
   </div>
 
-  <!-- PIN Gate -->
   <div id="pinGate">
     <div class="pin-box">
       <div class="mono" style="font-size:12px;letter-spacing:0.16em;">SND ADMIN ACCESS</div>
@@ -1144,12 +1132,12 @@
     </div>
   </div>
 
-  <!-- MOBILE-OPTIMIZED ADMIN PANEL -->
+  <!-- FULL MOBILE-FIRST ADMIN PANEL -->
   <div id="adminOverlay">
     <div class="admin-topbar">
       <div>
-        <div class="mono" style="font-size:12px;font-weight:700;letter-spacing:0.12em;">SND STUDIO // ADMIN</div>
-        <div class="mono" style="font-size:10px;color:var(--muted);">Modifica live per tutti i visitatori</div>
+        <div class="mono" style="font-size:12px;font-weight:700;letter-spacing:0.12em;">SND STUDIO // ADMIN TOTALE</div>
+        <div class="mono" style="font-size:10px;color:var(--muted);">Ogni campo si salva live per tutti</div>
       </div>
       <div style="display:flex;align-items:center;gap:8px;">
         <span class="admin-sync-badge mono" id="syncIndicator">CLOUD PRONTO</span>
@@ -1158,13 +1146,15 @@
     </div>
 
     <div class="admin-tabs mono">
-      <button type="button" class="admin-tab active" data-tab="tabBrand">1. Logo &amp; Testi</button>
-      <button type="button" class="admin-tab" data-tab="tabProduct">2. Foto &amp; Prezzo</button>
-      <button type="button" class="admin-tab" data-tab="tabSizes">3. Taglie &amp; Misure</button>
-      <button type="button" class="admin-tab" data-tab="tabDrop">4. Drop &amp; FAQ</button>
+      <button type="button" class="admin-tab active" data-tab="tabBrand">1. Brand &amp; Hero</button>
+      <button type="button" class="admin-tab" data-tab="tabCountdown">2. Countdown &amp; Stato</button>
+      <button type="button" class="admin-tab" data-tab="tabProduct">3. Foto &amp; Scheda</button>
+      <button type="button" class="admin-tab" data-tab="tabSizes">4. Taglie &amp; Misure</button>
+      <button type="button" class="admin-tab" data-tab="tabExtra">5. FAQ, Carrello &amp; Footer</button>
     </div>
 
     <div class="admin-body">
+      <!-- TAB 1: BRAND & HERO -->
       <div class="admin-pane active" id="tabBrand">
         <div class="field-card">
           <label>Logo Immagine Header (PNG/JPG)</label>
@@ -1182,24 +1172,80 @@
         </div>
 
         <div class="field-card">
-          <label>Nome Brand</label>
-          <input type="text" id="admBrandTitle" />
-          <label>Sottotitolo Brand</label>
-          <input type="text" id="admBrandSub" />
+          <label>Nome Brand &amp; Sottotitolo</label>
+          <input type="text" id="admBrandTitle" placeholder="SND" />
+          <input type="text" id="admBrandSub" placeholder="Starship Never Die" />
+          <label>Voci Menu Alto (Drop / Dettagli / FAQ)</label>
+          <div class="two-col-inputs">
+            <input type="text" id="admNavDrop" placeholder="Drop 01" />
+            <input type="text" id="admNavSpecs" placeholder="Dettagli" />
+          </div>
+          <input type="text" id="admNavFaq" placeholder="FAQ" />
         </div>
 
         <div class="field-card">
-          <label>Badge Hero</label>
+          <label>Badge &amp; Titolo Hero</label>
           <input type="text" id="admHeroBadge" />
-          <label>Titolo Principale Hero</label>
           <input type="text" id="admHeroTitle" />
           <label>Descrizione Hero</label>
           <textarea id="admHeroSubtitle"></textarea>
+          <label>Testo Pulsanti Hero (Principale / Secondario)</label>
+          <div class="two-col-inputs">
+            <input type="text" id="admHeroPrimaryCta" placeholder="Esplora Drop 01" />
+            <input type="text" id="admHeroSecondaryCta" placeholder="Guida Taglie" />
+          </div>
           <label>Barra Scorrevole Alta (Ticker)</label>
           <input type="text" id="admTicker" />
         </div>
       </div>
 
+      <!-- TAB 2: COUNTDOWN & STATUS -->
+      <div class="admin-pane" id="tabCountdown">
+        <div class="field-card">
+          <label>Visibilità Countdown</label>
+          <select id="admCountdownEnabled">
+            <option value="true">MOSTRA COUNTDOWN</option>
+            <option value="false">NASCONDI COUNTDOWN</option>
+          </select>
+          <label>Titolo Countdown</label>
+          <input type="text" id="admCountdownTitle" />
+          <label>Data e Ora Fine Countdown</label>
+          <input type="datetime-local" id="admCountdownDate" />
+          <label>Etichette Unità Tempo (GG / ORE / MIN / SEC)</label>
+          <div class="two-col-inputs">
+            <input type="text" id="admCdUnitDays" placeholder="GG" />
+            <input type="text" id="admCdUnitHours" placeholder="ORE" />
+            <input type="text" id="admCdUnitMins" placeholder="MIN" />
+            <input type="text" id="admCdUnitSecs" placeholder="SEC" />
+          </div>
+        </div>
+
+        <div class="field-card">
+          <label>Stato Vendite &amp; Etichette Stato</label>
+          <select id="admDropStatus">
+            <option value="live">DROP LIVE (Acquistabile)</option>
+            <option value="soldout">SOLD OUT (Blocca carrello)</option>
+          </select>
+          <div class="two-col-inputs">
+            <input type="text" id="admStatusLiveLabel" placeholder="DROP LIVE" />
+            <input type="text" id="admStatusSoldoutLabel" placeholder="SOLD OUT" />
+          </div>
+        </div>
+
+        <div class="field-card">
+          <label>Righe Box Riepilogo (Brand / Fit / Prezzo / Checkout)</label>
+          <div class="two-col-inputs">
+            <input type="text" id="admMetaLblBrand" placeholder="Etichetta BRAND" />
+            <input type="text" id="admFitLabel" placeholder="Regular Fit (~400 GSM)" />
+            <input type="text" id="admMetaLblFit" placeholder="Etichetta FIT / WEIGHT" />
+            <input type="text" id="admMetaLblPrice" placeholder="Etichetta PREZZO" />
+            <input type="text" id="admMetaLblCheckout" placeholder="Etichetta CHECKOUT" />
+            <input type="text" id="admMetaValCheckout" placeholder="Shopify Storefront API" />
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: PHOTOS & PRODUCT CARD -->
       <div class="admin-pane" id="tabProduct">
         <div class="field-card">
           <label>Galleria Foto — Heather Grey (Foto 1 = Principale)</label>
@@ -1228,19 +1274,31 @@
         </div>
 
         <div class="field-card">
-          <label>Sottotitolo Prodotto</label>
+          <label>Sottotitolo &amp; Nome Prodotto</label>
           <input type="text" id="admProductKicker" />
-          <label>Nome Felpa</label>
           <input type="text" id="admProductTitle" />
-          <label>Prezzo (€)</label>
-          <input type="number" id="admPrice" step="1" />
-          <label>Fit / Grammatura</label>
-          <input type="text" id="admFitLabel" />
+          <label>Prezzo (€) &amp; Nota IVA/Spedizione</label>
+          <div class="two-col-inputs">
+            <input type="number" id="admPrice" step="1" />
+            <input type="text" id="admTaxNote" />
+          </div>
           <label>Descrizione Felpa</label>
           <textarea id="admProductDesc"></textarea>
+          <label>Etichette Colori, Taglia &amp; Bottone Carrello</label>
+          <div class="two-col-inputs">
+            <input type="text" id="admColorLblPrefix" placeholder="COLORE" />
+            <input type="text" id="admColorBtnGrey" placeholder="Heather Grey" />
+            <input type="text" id="admColorBtnBlack" placeholder="Charcoal Black" />
+            <input type="text" id="admSizeLblPrefix" placeholder="TAGLIA" />
+          </div>
+          <div class="two-col-inputs">
+            <input type="text" id="admSizeGuideBtnText" placeholder="Tabella Taglie" />
+            <input type="text" id="admAddBtnPrefix" placeholder="Aggiungi al carrello" />
+          </div>
         </div>
       </div>
 
+      <!-- TAB 4: SIZES & SPECS -->
       <div class="admin-pane" id="tabSizes">
         <div class="field-card">
           <label>Taglie Attive sul Sito</label>
@@ -1253,7 +1311,14 @@
         </div>
 
         <div class="field-card">
-          <label>Misure Tabella Taglie (Torace | Lunghezza)</label>
+          <label>Intestazioni Guida Taglie (Taglia / Torace / Lunghezza)</label>
+          <input type="text" id="admSizeModalTitle" />
+          <div class="two-col-inputs">
+            <input type="text" id="admThSize" placeholder="TAGLIA" />
+            <input type="text" id="admThChest" placeholder="TORACE" />
+          </div>
+          <input type="text" id="admThLength" placeholder="LUNGHEZZA" />
+          <label>Misure (Torace | Lunghezza)</label>
           <input type="text" id="admMeasureS" placeholder="56 cm | 68 cm" />
           <input type="text" id="admMeasureM" placeholder="59 cm | 70 cm" />
           <input type="text" id="admMeasureL" placeholder="62 cm | 72 cm" />
@@ -1261,27 +1326,21 @@
         </div>
 
         <div class="field-card">
-          <label>Box Specifiche 01 / 02 / 03</label>
+          <label>Box Specifiche 01 / 02 / 03 (Titolo e Testo)</label>
+          <input type="text" id="admSpec1Title" placeholder="01 / TESSUTO" />
           <input type="text" id="admSpec1" />
+          <input type="text" id="admSpec2Title" placeholder="02 / VESTIBILITÀ" />
           <input type="text" id="admSpec2" />
+          <input type="text" id="admSpec3Title" placeholder="03 / CHECKOUT" />
           <input type="text" id="admSpec3" />
         </div>
       </div>
 
-      <div class="admin-pane" id="tabDrop">
+      <!-- TAB 5: FAQ, CART, FOOTER & PIN -->
+      <div class="admin-pane" id="tabExtra">
         <div class="field-card">
-          <label>Stato Vendite</label>
-          <select id="admDropStatus">
-            <option value="live">DROP LIVE (Acquistabile)</option>
-            <option value="soldout">SOLD OUT (Blocca carrello)</option>
-          </select>
-          <label>Titolo Countdown</label>
-          <input type="text" id="admCountdownTitle" />
-          <label>Data Fine Countdown</label>
-          <input type="datetime-local" id="admCountdownDate" />
-        </div>
-
-        <div class="field-card">
+          <label>Titolo Sezione FAQ</label>
+          <input type="text" id="admFaqSectionTitle" />
           <label>FAQ 1</label>
           <input type="text" id="admFaq1Q" />
           <textarea id="admFaq1A"></textarea>
@@ -1294,6 +1353,19 @@
         </div>
 
         <div class="field-card">
+          <label>Testi Carrello &amp; Checkout</label>
+          <div class="two-col-inputs">
+            <input type="text" id="admCartBtnPrefix" placeholder="Carrello" />
+            <input type="text" id="admCartDrawerTitle" placeholder="CARRELLO SND" />
+            <input type="text" id="admCartTotalLabel" placeholder="TOTALE" />
+            <input type="text" id="admCheckoutBtnText" placeholder="Procedi al Checkout Shopify" />
+          </div>
+          <input type="text" id="admCartEmptyText" placeholder="Il carrello è vuoto." />
+        </div>
+
+        <div class="field-card">
+          <label>Testo Footer &amp; PIN Accesso Admin</label>
+          <input type="text" id="admFooterCopyright" />
           <label>PIN Accesso Admin</label>
           <input type="text" id="admPin" />
         </div>
@@ -1319,30 +1391,68 @@
       logoUrl: "",
       brandTitle: "SND",
       brandSub: "Starship Never Die",
+      navDrop: "Drop 01",
+      navSpecs: "Dettagli",
+      navFaq: "FAQ",
       ticker: "SND — STARSHIP NEVER DIE // BEYOND THE DARKNESS // HEAVYWEIGHT ~400 GSM // HEATHER GREY & CHARCOAL BLACK // €50 //",
       heroBadge: "BEYOND THE DARKNESS // RELEASE 01",
       heroTitle: "STARSHIP NEVER DIE.",
       heroSubtitle: "Felpa regular fit heavyweight costruita su base ~400 GSM. Linee pulite, estetica essenziale dark-Y2K e checkout diretto su Shopify.",
+      heroPrimaryCta: "Esplora Drop 01",
+      heroSecondaryCta: "Guida Taglie",
+      countdownEnabled: true,
+      countdownTitle: "CHIUSURA DROP / PROSSIMO RESTOCK",
+      countdownDate: "2026-12-31T23:59",
+      cdUnitDays: "GG",
+      cdUnitHours: "ORE",
+      cdUnitMins: "MIN",
+      cdUnitSecs: "SEC",
+      dropStatus: "live",
+      statusLiveLabel: "DROP LIVE",
+      statusSoldoutLabel: "SOLD OUT",
+      metaLblBrand: "BRAND",
+      metaLblFit: "FIT / WEIGHT",
+      fitLabel: "Regular Fit (~400 GSM)",
+      metaLblPrice: "PREZZO",
+      metaLblCheckout: "CHECKOUT",
+      metaValCheckout: "Shopify Storefront API",
       productKicker: "HEAVYWEIGHT HOODIE — REGULAR FIT (~400 GSM)",
       productTitle: "SND REGULAR HOODIE",
       price: 50,
-      fitLabel: "Regular Fit (~400 GSM)",
+      taxNote: "IVA INCLUSA // SPEDIZIONE TRACCIATA",
       productDesc: "Cotone pesante circa 400 GSM con vestibilità regular fit e cappuccio strutturato. Disponibile in Heather Grey e Charcoal Black.",
+      colorLblPrefix: "COLORE",
+      colorBtnGrey: "Heather Grey",
+      colorBtnBlack: "Charcoal Black",
+      sizeLblPrefix: "TAGLIA",
+      sizeGuideBtnText: "Tabella Taglie",
+      addBtnPrefix: "Aggiungi al carrello",
       greyImages: [],
       blackImages: [],
       activeSizes: ["S", "M"],
+      sizeModalTitle: "GUIDA TAGLIE (CM) — REGULAR FIT",
+      thSize: "TAGLIA",
+      thChest: "TORACE",
+      thLength: "LUNGHEZZA",
       measures: { S: "56 cm | 68 cm", M: "59 cm | 70 cm", L: "62 cm | 72 cm", XL: "65 cm | 74 cm" },
+      spec1Title: "01 / TESSUTO",
       spec1: "Cotone heavyweight ~400 GSM, struttura compatta e morbida all'interno.",
+      spec2Title: "02 / VESTIBILITÀ",
       spec2: "Regular fit fedele alla taglia; prendi la tua taglia abituale.",
+      spec3Title: "03 / CHECKOUT",
       spec3: "Pagamento sicuro gestito direttamente da Shopify (starshipneverdie.myshopify.com).",
-      dropStatus: "live",
-      countdownTitle: "CHIUSURA DROP / PROSSIMO RESTOCK",
-      countdownDate: "2026-12-31T23:59",
+      faqSectionTitle: "FAQ // Informazioni",
       faqs: [
         { q: "Che vestibilità ha la felpa SND?", a: "Ha un taglio Regular Fit fedelissimo alla taglia, con cotone pesante ~400 GSM." },
         { q: "In quanto tempo avviene la spedizione?", a: "Gli ordini vengono elaborati entro 24/48h tramite Shopify con tracking inviato via email." },
         { q: "Come funziona il pagamento?", a: "Il checkout avviene direttamente su server sicuri Shopify con carta, Apple Pay, Google Pay o PayPal." }
-      ]
+      ],
+      cartBtnPrefix: "Carrello",
+      cartDrawerTitle: "CARRELLO SND",
+      cartTotalLabel: "TOTALE",
+      checkoutBtnText: "Procedi al Checkout Shopify",
+      cartEmptyText: "Il carrello è vuoto.",
+      footerCopyright: "© 2026 SND — STARSHIP NEVER DIE. ALL RIGHTS RESERVED."
     };
 
     let config = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
@@ -1490,7 +1600,6 @@
       renderGallery();
     });
 
-    // Touch Swipe on Stage
     let touchStartX = 0;
     const stage = document.getElementById("galleryStage");
     stage.addEventListener("touchstart", e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
@@ -1502,7 +1611,6 @@
       }
     }, { passive: true });
 
-    // INTERACTIVE LIGHTBOX WITH SWIPE + ARROWS + ZOOM
     const lightbox = document.getElementById("lightbox");
     const lbImg = document.getElementById("lightboxImg");
     const lbZoomBtn = document.getElementById("lbZoomToggle");
@@ -1586,23 +1694,45 @@
         document.getElementById("headerBrandSub").textContent = config.brandSub;
       }
 
+      document.getElementById("navDropLink").textContent = config.navDrop;
+      document.getElementById("navSpecsLink").textContent = config.navSpecs;
+      document.getElementById("navFaqLink").textContent = config.navFaq;
+      document.getElementById("cartBtnPrefix").textContent = config.cartBtnPrefix;
+
       document.getElementById("tickerText").textContent = `${config.ticker}   ${config.ticker}`;
       document.getElementById("heroBadge").textContent = config.heroBadge;
       document.getElementById("heroTitle").textContent = config.heroTitle;
       document.getElementById("heroSubtitle").textContent = config.heroSubtitle;
+      document.getElementById("heroPrimaryCta").textContent = config.heroPrimaryCta;
+      document.getElementById("openSizeModalHero").textContent = config.heroSecondaryCta;
 
+      document.getElementById("countdownWrap").style.display = config.countdownEnabled === false ? "none" : "flex";
+      document.getElementById("countdownTitle").textContent = config.countdownTitle;
+      document.getElementById("cdUnitDays").textContent = config.cdUnitDays;
+      document.getElementById("cdUnitHours").textContent = config.cdUnitHours;
+      document.getElementById("cdUnitMins").textContent = config.cdUnitMins;
+      document.getElementById("cdUnitSecs").textContent = config.cdUnitSecs;
+
+      document.getElementById("metaLblBrand").textContent = config.metaLblBrand;
       document.getElementById("metaBrand").textContent = `${config.brandTitle} — ${config.brandSub}`;
+      document.getElementById("metaLblFit").textContent = config.metaLblFit;
       document.getElementById("metaFit").textContent = config.fitLabel;
+      document.getElementById("metaLblPrice").textContent = config.metaLblPrice;
       document.getElementById("metaPrice").textContent = `€${Number(config.price).toFixed(2)}`;
+      document.getElementById("metaLblCheckout").textContent = config.metaLblCheckout;
+      document.getElementById("metaValCheckout").textContent = config.metaValCheckout;
+
       document.getElementById("productKicker").textContent = config.productKicker;
       document.getElementById("productTitle").textContent = config.productTitle;
       document.getElementById("productPrice").textContent = `€${Number(config.price).toFixed(2)}`;
+      document.getElementById("taxNoteText").textContent = config.taxNote;
       document.getElementById("productDesc").textContent = config.productDesc;
-      document.getElementById("countdownTitle").textContent = config.countdownTitle;
 
-      document.getElementById("spec1Text").textContent = config.spec1;
-      document.getElementById("spec2Text").textContent = config.spec2;
-      document.getElementById("spec3Text").textContent = config.spec3;
+      document.getElementById("colorLblPrefix").textContent = config.colorLblPrefix;
+      document.getElementById("colorBtnGrey").textContent = config.colorBtnGrey;
+      document.getElementById("colorBtnBlack").textContent = config.colorBtnBlack;
+      document.getElementById("sizeLblPrefix").textContent = config.sizeLblPrefix;
+      document.getElementById("openSizeModalBtn").textContent = config.sizeGuideBtnText;
 
       const dot = document.getElementById("liveDot");
       const statusTxt = document.getElementById("liveStatusText");
@@ -1610,14 +1740,14 @@
 
       if (config.dropStatus === "soldout") {
         dot.classList.add("soldout");
-        statusTxt.textContent = "SOLD OUT";
+        statusTxt.textContent = config.statusSoldoutLabel;
         addBtn.disabled = true;
-        addBtn.textContent = "SOLD OUT";
+        addBtn.textContent = config.statusSoldoutLabel;
       } else {
         dot.classList.remove("soldout");
-        statusTxt.textContent = "DROP LIVE";
+        statusTxt.textContent = config.statusLiveLabel;
         addBtn.disabled = false;
-        addBtn.textContent = `Aggiungi al carrello — €${config.price}`;
+        addBtn.textContent = `${config.addBtnPrefix} — €${config.price}`;
       }
 
       const sizeGrid = document.getElementById("sizeGrid");
@@ -1638,11 +1768,23 @@
       document.getElementById("selectedColorLabel").textContent = selectedColor;
       document.getElementById("selectedSizeLabel").textContent = selectedSize;
 
+      document.getElementById("sizeModalTitle").textContent = config.sizeModalTitle;
+      document.getElementById("thSize").textContent = config.thSize;
+      document.getElementById("thChest").textContent = config.thChest;
+      document.getElementById("thLength").textContent = config.thLength;
       document.getElementById("sizeTableBody").innerHTML = config.activeSizes.map(sz => {
         const parts = (config.measures[sz] || "— | —").split("|");
         return `<tr><td>${sz}</td><td>${(parts[0] || "").trim()}</td><td>${(parts[1] || "").trim()}</td></tr>`;
       }).join("");
 
+      document.getElementById("spec1Title").textContent = config.spec1Title;
+      document.getElementById("spec1Text").textContent = config.spec1;
+      document.getElementById("spec2Title").textContent = config.spec2Title;
+      document.getElementById("spec2Text").textContent = config.spec2;
+      document.getElementById("spec3Title").textContent = config.spec3Title;
+      document.getElementById("spec3Text").textContent = config.spec3;
+
+      document.getElementById("faqSectionTitle").textContent = config.faqSectionTitle;
       const faqList = document.getElementById("faqList");
       faqList.innerHTML = config.faqs.map(item => `
         <div class="faq-item">
@@ -1652,6 +1794,12 @@
       `).join("");
       faqList.querySelectorAll(".faq-q").forEach(btn => btn.addEventListener("click", () => btn.parentElement.classList.toggle("open")));
 
+      document.getElementById("cartDrawerTitle").textContent = config.cartDrawerTitle;
+      document.getElementById("cartTotalLabel").textContent = config.cartTotalLabel;
+      document.getElementById("checkoutBtn").textContent = config.checkoutBtnText;
+      document.getElementById("footerCopyrightText").textContent = config.footerCopyright;
+
+      updateCountdown();
       renderGallery();
       renderCart();
     }
@@ -1676,7 +1824,6 @@
     }
     setInterval(updateCountdown, 1000);
 
-    // Shopify Storefront
     async function loadShopifyVariants() {
       const query = `{ products(first: 10) { edges { node { variants(first: 25) { edges { node { id title selectedOptions { name value } } } } } } } }`;
       try {
@@ -1709,14 +1856,14 @@
       document.getElementById("cartCount").textContent = cart.reduce((s, i) => s + i.qty, 0);
       document.getElementById("cartTotal").textContent = `€${cart.reduce((s, i) => s + i.qty * Number(config.price), 0).toFixed(2)}`;
       if (!cart.length) {
-        list.innerHTML = `<p class="mono" style="font-size:12px;color:var(--muted);">Il carrello è vuoto.</p>`;
+        list.innerHTML = `<p class="mono" style="font-size:12px;color:var(--muted);">${config.cartEmptyText}</p>`;
         return;
       }
       list.innerHTML = cart.map((item, idx) => `
         <div class="cart-item">
           <div>
             <div style="font-size:13px;font-weight:700;">${config.productTitle} — ${item.color}</div>
-            <div class="mono" style="font-size:11px;color:var(--muted);">Taglia ${item.size} × ${item.qty} — €${(item.qty * Number(config.price)).toFixed(2)}</div>
+            <div class="mono" style="font-size:11px;color:var(--muted);">${config.sizeLblPrefix} ${item.size} × ${item.qty} — €${(item.qty * Number(config.price)).toFixed(2)}</div>
           </div>
           <button type="button" class="close-btn mono" onclick="removeCartItem(${idx})">Rimuovi</button>
         </div>
@@ -1767,7 +1914,6 @@
     document.getElementById("openSizeModalHero").addEventListener("click", () => sizeModal.classList.add("open"));
     document.getElementById("closeSizeModal").addEventListener("click", () => sizeModal.classList.remove("open"));
 
-    // Admin Access
     const pinGate = document.getElementById("pinGate");
     const pinInput = document.getElementById("pinInput");
     function requestAdminAccess() {
@@ -1797,7 +1943,6 @@
     document.getElementById("confirmPinBtn").addEventListener("click", verifyPin);
     pinInput.addEventListener("keydown", e => { if (e.key === "Enter") verifyPin(); });
 
-    // ADMIN MULTI-PHOTO RENDERER
     let draftConfig = null;
 
     function renderAdminPhotoGrid(colorKey, containerId) {
@@ -1840,10 +1985,35 @@
       document.getElementById("admLogoUrl").value = draftConfig.logoUrl || "";
       document.getElementById("admBrandTitle").value = draftConfig.brandTitle;
       document.getElementById("admBrandSub").value = draftConfig.brandSub;
+      document.getElementById("admNavDrop").value = draftConfig.navDrop;
+      document.getElementById("admNavSpecs").value = draftConfig.navSpecs;
+      document.getElementById("admNavFaq").value = draftConfig.navFaq;
+
       document.getElementById("admHeroBadge").value = draftConfig.heroBadge;
       document.getElementById("admHeroTitle").value = draftConfig.heroTitle;
       document.getElementById("admHeroSubtitle").value = draftConfig.heroSubtitle;
+      document.getElementById("admHeroPrimaryCta").value = draftConfig.heroPrimaryCta;
+      document.getElementById("admHeroSecondaryCta").value = draftConfig.heroSecondaryCta;
       document.getElementById("admTicker").value = draftConfig.ticker;
+
+      document.getElementById("admCountdownEnabled").value = String(draftConfig.countdownEnabled !== false);
+      document.getElementById("admCountdownTitle").value = draftConfig.countdownTitle;
+      document.getElementById("admCountdownDate").value = draftConfig.countdownDate;
+      document.getElementById("admCdUnitDays").value = draftConfig.cdUnitDays;
+      document.getElementById("admCdUnitHours").value = draftConfig.cdUnitHours;
+      document.getElementById("admCdUnitMins").value = draftConfig.cdUnitMins;
+      document.getElementById("admCdUnitSecs").value = draftConfig.cdUnitSecs;
+
+      document.getElementById("admDropStatus").value = draftConfig.dropStatus;
+      document.getElementById("admStatusLiveLabel").value = draftConfig.statusLiveLabel;
+      document.getElementById("admStatusSoldoutLabel").value = draftConfig.statusSoldoutLabel;
+
+      document.getElementById("admMetaLblBrand").value = draftConfig.metaLblBrand;
+      document.getElementById("admFitLabel").value = draftConfig.fitLabel;
+      document.getElementById("admMetaLblFit").value = draftConfig.metaLblFit;
+      document.getElementById("admMetaLblPrice").value = draftConfig.metaLblPrice;
+      document.getElementById("admMetaLblCheckout").value = draftConfig.metaLblCheckout;
+      document.getElementById("admMetaValCheckout").value = draftConfig.metaValCheckout;
 
       renderAdminPhotoGrid("greyImages", "admGreyGrid");
       renderAdminPhotoGrid("blackImages", "admBlackGrid");
@@ -1851,22 +2021,33 @@
       document.getElementById("admProductKicker").value = draftConfig.productKicker;
       document.getElementById("admProductTitle").value = draftConfig.productTitle;
       document.getElementById("admPrice").value = draftConfig.price;
-      document.getElementById("admFitLabel").value = draftConfig.fitLabel;
+      document.getElementById("admTaxNote").value = draftConfig.taxNote;
       document.getElementById("admProductDesc").value = draftConfig.productDesc;
+      document.getElementById("admColorLblPrefix").value = draftConfig.colorLblPrefix;
+      document.getElementById("admColorBtnGrey").value = draftConfig.colorBtnGrey;
+      document.getElementById("admColorBtnBlack").value = draftConfig.colorBtnBlack;
+      document.getElementById("admSizeLblPrefix").value = draftConfig.sizeLblPrefix;
+      document.getElementById("admSizeGuideBtnText").value = draftConfig.sizeGuideBtnText;
+      document.getElementById("admAddBtnPrefix").value = draftConfig.addBtnPrefix;
 
       document.querySelectorAll(".admSizeCb").forEach(cb => cb.checked = draftConfig.activeSizes.includes(cb.value));
+      document.getElementById("admSizeModalTitle").value = draftConfig.sizeModalTitle;
+      document.getElementById("admThSize").value = draftConfig.thSize;
+      document.getElementById("admThChest").value = draftConfig.thChest;
+      document.getElementById("admThLength").value = draftConfig.thLength;
       document.getElementById("admMeasureS").value = draftConfig.measures.S || "";
       document.getElementById("admMeasureM").value = draftConfig.measures.M || "";
       document.getElementById("admMeasureL").value = draftConfig.measures.L || "";
       document.getElementById("admMeasureXL").value = draftConfig.measures.XL || "";
+
+      document.getElementById("admSpec1Title").value = draftConfig.spec1Title;
       document.getElementById("admSpec1").value = draftConfig.spec1;
+      document.getElementById("admSpec2Title").value = draftConfig.spec2Title;
       document.getElementById("admSpec2").value = draftConfig.spec2;
+      document.getElementById("admSpec3Title").value = draftConfig.spec3Title;
       document.getElementById("admSpec3").value = draftConfig.spec3;
 
-      document.getElementById("admDropStatus").value = draftConfig.dropStatus;
-      document.getElementById("admCountdownTitle").value = draftConfig.countdownTitle;
-      document.getElementById("admCountdownDate").value = draftConfig.countdownDate;
-
+      document.getElementById("admFaqSectionTitle").value = draftConfig.faqSectionTitle;
       const f = draftConfig.faqs;
       document.getElementById("admFaq1Q").value = f[0]?.q || "";
       document.getElementById("admFaq1A").value = f[0]?.a || "";
@@ -1874,6 +2055,13 @@
       document.getElementById("admFaq2A").value = f[1]?.a || "";
       document.getElementById("admFaq3Q").value = f[2]?.q || "";
       document.getElementById("admFaq3A").value = f[2]?.a || "";
+
+      document.getElementById("admCartBtnPrefix").value = draftConfig.cartBtnPrefix;
+      document.getElementById("admCartDrawerTitle").value = draftConfig.cartDrawerTitle;
+      document.getElementById("admCartTotalLabel").value = draftConfig.cartTotalLabel;
+      document.getElementById("admCheckoutBtnText").value = draftConfig.checkoutBtnText;
+      document.getElementById("admCartEmptyText").value = draftConfig.cartEmptyText;
+      document.getElementById("admFooterCopyright").value = draftConfig.footerCopyright;
       document.getElementById("admPin").value = draftConfig.pin;
 
       document.getElementById("adminOverlay").classList.add("open");
@@ -1931,38 +2119,81 @@
 
       draftConfig.brandTitle = document.getElementById("admBrandTitle").value.trim() || "SND";
       draftConfig.brandSub = document.getElementById("admBrandSub").value.trim();
+      draftConfig.navDrop = document.getElementById("admNavDrop").value.trim() || "Drop 01";
+      draftConfig.navSpecs = document.getElementById("admNavSpecs").value.trim() || "Dettagli";
+      draftConfig.navFaq = document.getElementById("admNavFaq").value.trim() || "FAQ";
+
       draftConfig.heroBadge = document.getElementById("admHeroBadge").value.trim();
       draftConfig.heroTitle = document.getElementById("admHeroTitle").value.trim();
       draftConfig.heroSubtitle = document.getElementById("admHeroSubtitle").value.trim();
+      draftConfig.heroPrimaryCta = document.getElementById("admHeroPrimaryCta").value.trim() || "Esplora Drop 01";
+      draftConfig.heroSecondaryCta = document.getElementById("admHeroSecondaryCta").value.trim() || "Guida Taglie";
       draftConfig.ticker = document.getElementById("admTicker").value.trim();
+
+      draftConfig.countdownEnabled = document.getElementById("admCountdownEnabled").value === "true";
+      draftConfig.countdownTitle = document.getElementById("admCountdownTitle").value.trim();
+      draftConfig.countdownDate = document.getElementById("admCountdownDate").value;
+      draftConfig.cdUnitDays = document.getElementById("admCdUnitDays").value.trim() || "GG";
+      draftConfig.cdUnitHours = document.getElementById("admCdUnitHours").value.trim() || "ORE";
+      draftConfig.cdUnitMins = document.getElementById("admCdUnitMins").value.trim() || "MIN";
+      draftConfig.cdUnitSecs = document.getElementById("admCdUnitSecs").value.trim() || "SEC";
+
+      draftConfig.dropStatus = document.getElementById("admDropStatus").value;
+      draftConfig.statusLiveLabel = document.getElementById("admStatusLiveLabel").value.trim() || "DROP LIVE";
+      draftConfig.statusSoldoutLabel = document.getElementById("admStatusSoldoutLabel").value.trim() || "SOLD OUT";
+
+      draftConfig.metaLblBrand = document.getElementById("admMetaLblBrand").value.trim() || "BRAND";
+      draftConfig.fitLabel = document.getElementById("admFitLabel").value.trim();
+      draftConfig.metaLblFit = document.getElementById("admMetaLblFit").value.trim() || "FIT / WEIGHT";
+      draftConfig.metaLblPrice = document.getElementById("admMetaLblPrice").value.trim() || "PREZZO";
+      draftConfig.metaLblCheckout = document.getElementById("admMetaLblCheckout").value.trim() || "CHECKOUT";
+      draftConfig.metaValCheckout = document.getElementById("admMetaValCheckout").value.trim() || "Shopify Storefront API";
 
       draftConfig.productKicker = document.getElementById("admProductKicker").value.trim();
       draftConfig.productTitle = document.getElementById("admProductTitle").value.trim();
       draftConfig.price = Number(document.getElementById("admPrice").value) || 50;
-      draftConfig.fitLabel = document.getElementById("admFitLabel").value.trim();
+      draftConfig.taxNote = document.getElementById("admTaxNote").value.trim();
       draftConfig.productDesc = document.getElementById("admProductDesc").value.trim();
+      draftConfig.colorLblPrefix = document.getElementById("admColorLblPrefix").value.trim() || "COLORE";
+      draftConfig.colorBtnGrey = document.getElementById("admColorBtnGrey").value.trim() || "Heather Grey";
+      draftConfig.colorBtnBlack = document.getElementById("admColorBtnBlack").value.trim() || "Charcoal Black";
+      draftConfig.sizeLblPrefix = document.getElementById("admSizeLblPrefix").value.trim() || "TAGLIA";
+      draftConfig.sizeGuideBtnText = document.getElementById("admSizeGuideBtnText").value.trim() || "Tabella Taglie";
+      draftConfig.addBtnPrefix = document.getElementById("admAddBtnPrefix").value.trim() || "Aggiungi al carrello";
 
       const checked = Array.from(document.querySelectorAll(".admSizeCb:checked")).map(c => c.value);
       draftConfig.activeSizes = checked.length ? checked : ["S", "M"];
+      draftConfig.sizeModalTitle = document.getElementById("admSizeModalTitle").value.trim() || "GUIDA TAGLIE";
+      draftConfig.thSize = document.getElementById("admThSize").value.trim() || "TAGLIA";
+      draftConfig.thChest = document.getElementById("admThChest").value.trim() || "TORACE";
+      draftConfig.thLength = document.getElementById("admThLength").value.trim() || "LUNGHEZZA";
       draftConfig.measures = {
         S: document.getElementById("admMeasureS").value.trim(),
         M: document.getElementById("admMeasureM").value.trim(),
         L: document.getElementById("admMeasureL").value.trim(),
         XL: document.getElementById("admMeasureXL").value.trim()
       };
+
+      draftConfig.spec1Title = document.getElementById("admSpec1Title").value.trim() || "01 / TESSUTO";
       draftConfig.spec1 = document.getElementById("admSpec1").value.trim();
+      draftConfig.spec2Title = document.getElementById("admSpec2Title").value.trim() || "02 / VESTIBILITÀ";
       draftConfig.spec2 = document.getElementById("admSpec2").value.trim();
+      draftConfig.spec3Title = document.getElementById("admSpec3Title").value.trim() || "03 / CHECKOUT";
       draftConfig.spec3 = document.getElementById("admSpec3").value.trim();
 
-      draftConfig.dropStatus = document.getElementById("admDropStatus").value;
-      draftConfig.countdownTitle = document.getElementById("admCountdownTitle").value.trim();
-      draftConfig.countdownDate = document.getElementById("admCountdownDate").value;
-
+      draftConfig.faqSectionTitle = document.getElementById("admFaqSectionTitle").value.trim() || "FAQ // Informazioni";
       draftConfig.faqs = [
         { q: document.getElementById("admFaq1Q").value.trim(), a: document.getElementById("admFaq1A").value.trim() },
         { q: document.getElementById("admFaq2Q").value.trim(), a: document.getElementById("admFaq2A").value.trim() },
         { q: document.getElementById("admFaq3Q").value.trim(), a: document.getElementById("admFaq3A").value.trim() }
       ].filter(f => f.q);
+
+      draftConfig.cartBtnPrefix = document.getElementById("admCartBtnPrefix").value.trim() || "Carrello";
+      draftConfig.cartDrawerTitle = document.getElementById("admCartDrawerTitle").value.trim() || "CARRELLO SND";
+      draftConfig.cartTotalLabel = document.getElementById("admCartTotalLabel").value.trim() || "TOTALE";
+      draftConfig.checkoutBtnText = document.getElementById("admCheckoutBtnText").value.trim() || "Procedi al Checkout Shopify";
+      draftConfig.cartEmptyText = document.getElementById("admCartEmptyText").value.trim() || "Il carrello è vuoto.";
+      draftConfig.footerCopyright = document.getElementById("admFooterCopyright").value.trim();
       draftConfig.pin = document.getElementById("admPin").value.trim() || "snd2026";
 
       try {
@@ -1990,7 +2221,6 @@
       }
     });
 
-    // Starfield Canvas
     const canvas = document.getElementById("bgCanvas");
     const ctx = canvas.getContext("2d");
     let stars = [];
